@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    Principle: <input type="text" id="p"> <br><br>
+    rate: <input type="text" id="r"> <br><br>
+    time: <input type="text" id="t"><br><br>
+        <button onclick="getvalue()">SI</button> <br><br>
+
+        SI: <input type="text" id="SI">
+
+    <script>
+
+            function getvalue(){
+                 a=parseInt(document.getElementById("p").value)
+                 b=parseInt(document.getElementById("r").value)
+                 c=parseInt(document.getElementById("t").value)
+
+                 let SI=( a*b*c)/100
+
+                 document.getElementById("SI").value=SI
+            }
+
+
+    </script>
+    
+</body>
+</html>

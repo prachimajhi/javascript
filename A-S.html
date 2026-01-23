@@ -1,0 +1,37 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="1st"> + <input type="text" id="2nd"> = <input type="text" id="3rd">
+    <button onclick="getValue()">Add</button>
+
+    <input type="text" id="fst"> - <input type="text" id="snd"> = <input type="text" id="trd">
+    <button onclick="getValue1()">Sub</button>
+
+
+<script>
+        function getValue(){
+            a=parseInt(document.getElementById("1st").value)
+            b=parseInt(document.getElementById("2nd").value)
+
+            c=a+b
+
+            document.getElementById("3rd").value=c
+        } 
+
+        function getValue1(){
+            a=parseInt(document.getElementById("fst").value)
+            b=parseInt(document.getElementById("snd").value)
+
+            c=a-b
+
+            document.getElementById("trd").value=c
+        }
+        </script>
+
+        </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+Enter a age of person: <input type="text" id="first"> <button onclick="vote()">check</button> <input type="text" id="second">
+
+<script>
+
+function vote(){
+
+   let age= parseInt(document.getElementById("first").value)
+
+    if (age>=18){
+        document.getElementById("second").value="eligble for vote"
+
+    }
+    else {
+         document.getElementById("second").value=" not eligble for vote"
+ 
+    }
+}
+
+
+</script>
+
+</body>
+</html>

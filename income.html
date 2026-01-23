@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+Gross salery:  <input type="text" id="gs">
+deduction:   <input type="text" id="d">
+   <button onclick="taxableIncome()">sub</button>
+Taxable income: <input type="text" id="sub">
+<br><br>
+
+ 
+        Taxable Income: <input type="text" id="ti">
+        Applicable tax rate: <input type="text" id="atr">
+        Tax rebute: <input type="text" id="tr">
+                <button onclick="taxableIncome()">icome tax</button>
+        Income Tax: <input type="text" id="it">
+    
+<script>
+function taxableIncome() { 
+ a=document.getElementById("gs").value
+  b=document.getElementById("d").value
+  c=a-b
+  document.getElementById("sub").value=c
+
+  d=document.getElementById("ti").value
+  e=document.getElementById("atr").value
+  f=document.getElementById("tr").value
+      g=(d*e/100)-f
+  document.getElementById("it").value=g
+  
+   
+
+}
+
+
+</script>
+
+
+
+</body>
+</html>

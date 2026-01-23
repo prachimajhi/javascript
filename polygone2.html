@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+#first{
+    height: 150px;
+    width: 150px;   
+    background-color: red;
+    margin: 100px;
+    animation: beat .25 infinite alternate;
+    clip-path: polygon(
+        50% 80%,
+          20% 60%,
+            0% 35%,
+              20% 10%,
+                50% 25%,
+                  80% 10%,
+                    50% 80%,
+                      100% 35%,
+                        80% 60%,
+    )
+   /* animation-name: first_effect;
+    animation-duration: .25s;
+    animation-iteration-count:infinite;
+    animation-timing-function: ease;
+    transform-origin: center;*/
+
+}
+@keyframes first_effect{
+
+    to{transform: scale(1.2);}
+
+   /* to{width: 900px;background-color: blueviolet;}
+
+   /* 0%{background-color: yellow; width: 250px;}
+     25%{background-color: green; width: 350px;}
+     100%{background-color: aqua;width: 450px;}
+      75%{background-color: orchid; width: 550px;}
+       100%{background-color:blueviolet; height: 700px;width: 650px;border-radius: 50%;}*/
+}
+
+
+
+    </style>
+</head>
+<body>
+
+    <div id="first"></div>
+    
+</body>
+</html>

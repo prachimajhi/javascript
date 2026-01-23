@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+  Enter a distance in a meter:  <input type="text" id="first">
+  <button onclick="converter()">Convert</button>
+  Distance in a centimeter: <input type="text" id="second">
+  <br><br>
+
+  Enter a temperature in feranite: <input type="text" id="third">
+  <button onclick="converter1()">Convert</button>
+  temperature in celcious: <input type="text" id="fourth">
+  <br><br>
+
+  Enter amount in INR: <input type="text" id="fifth">
+  <button onclick="converter2()">Convert</button>
+  Value in USD: <input type="text" id="sixth">
+  <br><br>
+
+  enter a value of a: <input type="text" id="seventh">
+  enter a value of b: <input type="text" id="eighth">
+  <button onclick="converter3()">Convert</button>
+  (a+b)<sup>2</sup> <input type="text" id="nineth">
+  <br><br>
+
+<script>
+function converter(){ 
+    a = parseInt(document.getElementById("first").value)
+
+    b = a*1000
+
+    document.getElementById("second").value=b
+}
+function converter1(){ 
+    f= parseInt(document.getElementById("third").value)
+
+    c=(f-32)*5/9    
+
+    document.getElementById("fourth").value=c
+}
+function converter2(){ 
+    i= parseInt(document.getElementById("fifth").value)
+
+    d=i/83.25    
+
+    document.getElementById("sixth").value=d
+}
+function converter3(){ 
+    a= parseInt(document.getElementById("seventh").value)
+    b=parseInt(document.getElementById("eighth").value)
+
+    c=(a*a)+2*a*b+(b*b)
+
+    document.getElementById("nineth").value=c  
+}
+  </script>
+
+</body>
+</html>

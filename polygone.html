@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            position: relative; width: 250px;height: 250px;
+        }
+        #parent:hover #first{
+                        transform: translate(111px,124px);
+        }
+
+         #parent:hover #third{
+                        transform: translate(111px,124px);
+        }
+         #first{ height: 200px; width: 200px; background-color: red;
+                
+               clip-path: polygon(25% 0, 75% 0,100% 25%,100% 75% ,75% 100%, 25% 100%, 0 75%,0 25%);
+               z-index: 1;
+               position: absolute;
+               transition: all;
+               transition-duration: 3s;
+        } 
+
+        #second{ height: 200px; width: 200px; background-color:green;
+               
+               clip-path: polygon(25% 0, 75% 0,100% 25%,100% 75% ,75% 100%, 25% 100%, 0 75%,0 25%);
+               z-index: 2;
+               position: absolute;
+        }
+         #third{ height: 200px; width: 200px; background-color:green;
+               
+               clip-path: polygon(25% 0, 75% 0,100% 25%,100% 75% ,75% 100%, 25% 100%, 0 75%,0 25%);
+               z-index: -2;
+               position: absolute;
+        }
+         
+
+         
+
+    </style>
+</head>
+<body> <div id="parent"> 
+          <div id="first"> </div>
+          <div id="second"></div>
+         <div id="third"></div>
+        </div>
+    
+</body>
+</html>

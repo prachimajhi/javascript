@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     
+</body>
+
+<input type="text" id="f"> + <input type="text" id="s"> = <input type="text" id="t">
+<button onclick="getvalue()">Add</button>
+
+<input type="text" id="f"> - <input type="text" id="s"> = <input type="text" id="t1">
+<button onclick="getvalue()">sub</button>
+
+<input type="text" id="f"> * <input type="text" id="s"> = <input type="text" id="t">
+<button onclick="getvalue()">multiply</button>
+
+
+<script>
+
+    function getvalue(){
+          let  a= document.getElementById("f").value
+            b=document.getElementById("s").value
+               /* c=a+b  (coancatinate  the number only*/
+            c=parseInt(a)+parseInt(b)
+            document.getElementById("t").value=c
+
+    }
+   
+
+      /*  let a=5
+        let b=5
+        let c=5
+        document.write( "Addintion is =",c)*/
+
+     function getvalue(){
+            a=document.getElementById("f").value
+            b=document.getElementById("s").value
+               /* c=a+b  (coancatinate  the number only*/
+            c=parseInt(a)-parseInt(b)
+            document.getElementById("t").value=c
+
+    }
+
+     function getvalue(){
+            a=document.getElementById("f1").value
+            b=document.getElementById("s1").value
+               /* c=a+b  (coancatinate  the number only*/
+            c=parseInt(a)*parseInt(b)
+            document.getElementById("t1").value=c
+     }
+
+
+    </script>
+    
+
+</html>   
